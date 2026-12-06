@@ -1,269 +1,5 @@
 {
   "upcoming": {
-    "401884739": {
-      "kickoffUtc": "2026-11-06T19:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884745": {
-      "kickoffUtc": "2026-11-07T14:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884740": {
-      "kickoffUtc": "2026-11-07T14:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884744": {
-      "kickoffUtc": "2026-11-07T14:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884737": {
-      "kickoffUtc": "2026-11-07T14:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884743": {
-      "kickoffUtc": "2026-11-07T17:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884738": {
-      "kickoffUtc": "2026-11-08T14:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401884741": {
-      "kickoffUtc": "2026-11-08T16:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ger.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874815": {
-      "kickoffUtc": "2026-11-06T19:45:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874791": {
-      "kickoffUtc": "2026-11-07T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874811": {
-      "kickoffUtc": "2026-11-07T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874974": {
-      "kickoffUtc": "2026-11-07T17:00:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874803": {
-      "kickoffUtc": "2026-11-07T19:45:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874810": {
-      "kickoffUtc": "2026-11-08T11:30:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401875018": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401874800": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "ita.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876405": {
-      "kickoffUtc": "2026-11-06T19:45:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876411": {
-      "kickoffUtc": "2026-11-07T18:00:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876407": {
-      "kickoffUtc": "2026-11-07T20:05:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876406": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876412": {
-      "kickoffUtc": "2026-11-08T16:15:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876410": {
-      "kickoffUtc": "2026-11-08T16:15:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876409": {
-      "kickoffUtc": "2026-11-08T16:15:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401876408": {
-      "kickoffUtc": "2026-11-08T16:15:00+00:00",
-      "status": "scheduled",
-      "competition": "fra.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401879242": {
-      "kickoffUtc": "2026-11-06T20:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401878758": {
-      "kickoffUtc": "2026-11-07T12:30:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401878760": {
-      "kickoffUtc": "2026-11-07T15:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401879241": {
-      "kickoffUtc": "2026-11-07T15:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401878757": {
-      "kickoffUtc": "2026-11-07T17:30:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401879244": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401879243": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401878759": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401879239": {
-      "kickoffUtc": "2026-11-08T14:00:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401879240": {
-      "kickoffUtc": "2026-11-08T16:30:00+00:00",
-      "status": "scheduled",
-      "competition": "eng.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882809": {
-      "kickoffUtc": "2026-11-06T20:00:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882812": {
-      "kickoffUtc": "2026-11-07T13:00:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882813": {
-      "kickoffUtc": "2026-11-07T15:15:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882811": {
-      "kickoffUtc": "2026-11-07T17:30:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882808": {
-      "kickoffUtc": "2026-11-07T20:00:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882814": {
-      "kickoffUtc": "2026-11-08T13:00:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882810": {
-      "kickoffUtc": "2026-11-08T15:15:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882815": {
-      "kickoffUtc": "2026-11-08T17:30:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882807": {
-      "kickoffUtc": "2026-11-08T17:30:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
-    "401882816": {
-      "kickoffUtc": "2026-11-08T20:00:00+00:00",
-      "status": "scheduled",
-      "competition": "esp.1",
-      "announcedAt": "2026-11-06T00:02:19.6585069+00:00"
-    },
     "401879233": {
       "kickoffUtc": "2026-11-21T12:30:00+00:00",
       "status": "scheduled",
@@ -1673,114 +1409,285 @@
       "status": "scheduled",
       "competition": "esp.1",
       "announcedAt": "2026-12-03T23:02:18.8872353+00:00"
+    },
+    "401915511": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915500": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915494": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915499": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915496": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915495": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915487": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915498": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915497": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915493": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915488": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915492": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915491": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915486": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915510": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915485": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915489": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915490": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915737": {
+      "kickoffUtc": "2026-12-10T15:30:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915800": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915736": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915799": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915735": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915798": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915734": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915733": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915797": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915796": {
+      "kickoffUtc": "2026-12-10T17:45:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915795": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915732": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915629": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915794": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915792": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915793": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915628": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401915630": {
+      "kickoffUtc": "2026-12-10T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "uefa.europa.conf",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401879206": {
+      "kickoffUtc": "2026-12-12T15:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401878744": {
+      "kickoffUtc": "2026-12-12T15:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401878743": {
+      "kickoffUtc": "2026-12-12T15:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401878742": {
+      "kickoffUtc": "2026-12-12T17:30:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401878746": {
+      "kickoffUtc": "2026-12-13T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401878745": {
+      "kickoffUtc": "2026-12-13T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401878741": {
+      "kickoffUtc": "2026-12-13T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401879208": {
+      "kickoffUtc": "2026-12-13T16:30:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401879207": {
+      "kickoffUtc": "2026-12-13T19:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
+    },
+    "401879205": {
+      "kickoffUtc": "2026-12-14T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "eng.1",
+      "announcedAt": "2026-12-06T23:03:02.5711104+00:00"
     }
   },
   "results": {
-    "401915534": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915538": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915526": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915536": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915527": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915535": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915537": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915528": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915529": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915533": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915525": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915531": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915522": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915532": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915524": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915523": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915530": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915831": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915830": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915829": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915828": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915826": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915742": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915741": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915827": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915825": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915824": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915817": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915740": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915823": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915822": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915821": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915819": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915818": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
-    "401915820": {
-      "announcedAt": "2026-11-06T00:01:33.5856199+00:00"
-    },
     "401879242": {
       "announcedAt": "2026-11-07T00:01:55.5654639+00:00"
     },
@@ -2497,6 +2404,54 @@
     },
     "401876379": {
       "announcedAt": "2026-12-05T23:02:10.940929+00:00"
+    },
+    "401879212": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401878748": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401879209": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401882781": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401882785": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401882782": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401882784": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401884711": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401884710": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401875017": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401875029": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401875006": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401874995": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401876377": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401876380": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
+    },
+    "401876383": {
+      "announcedAt": "2026-12-06T23:02:11.7826944+00:00"
     }
   }
 }
