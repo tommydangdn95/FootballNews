@@ -2201,6 +2201,24 @@
       "status": "scheduled",
       "competition": "ita.1",
       "announcedAt": "2026-12-14T23:02:07.5037173+00:00"
+    },
+    "401882762": {
+      "kickoffUtc": "2026-12-19T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "esp.1",
+      "announcedAt": "2026-12-15T23:01:19.4704457+00:00"
+    },
+    "401882764": {
+      "kickoffUtc": "2026-12-20T15:15:00+00:00",
+      "status": "scheduled",
+      "competition": "esp.1",
+      "announcedAt": "2026-12-15T23:01:19.4704457+00:00"
+    },
+    "401882763": {
+      "kickoffUtc": "2026-12-20T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "esp.1",
+      "announcedAt": "2026-12-15T23:01:19.4704457+00:00"
     }
   },
   "results": {
