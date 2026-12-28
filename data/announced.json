@@ -1511,6 +1511,120 @@
       "status": "scheduled",
       "competition": "esp.1",
       "announcedAt": "2026-12-27T23:01:55.8048074+00:00"
+    },
+    "401875057": {
+      "kickoffUtc": "2027-01-02T11:30:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401875014": {
+      "kickoffUtc": "2027-01-02T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401875042": {
+      "kickoffUtc": "2027-01-02T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401875076": {
+      "kickoffUtc": "2027-01-02T17:00:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401874986": {
+      "kickoffUtc": "2027-01-02T19:45:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401874793": {
+      "kickoffUtc": "2027-01-03T11:30:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401874830": {
+      "kickoffUtc": "2027-01-03T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401874770": {
+      "kickoffUtc": "2027-01-03T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401875020": {
+      "kickoffUtc": "2027-01-03T17:00:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401875000": {
+      "kickoffUtc": "2027-01-03T19:45:00+00:00",
+      "status": "scheduled",
+      "competition": "ita.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876367": {
+      "kickoffUtc": "2027-01-02T16:00:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876363": {
+      "kickoffUtc": "2027-01-02T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876364": {
+      "kickoffUtc": "2027-01-02T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876361": {
+      "kickoffUtc": "2027-01-02T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876360": {
+      "kickoffUtc": "2027-01-02T20:00:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876366": {
+      "kickoffUtc": "2027-01-03T14:00:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876365": {
+      "kickoffUtc": "2027-01-03T16:15:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876362": {
+      "kickoffUtc": "2027-01-03T16:15:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
+    },
+    "401876359": {
+      "kickoffUtc": "2027-01-03T19:45:00+00:00",
+      "status": "scheduled",
+      "competition": "fra.1",
+      "announcedAt": "2026-12-28T23:02:02.7989315+00:00"
     }
   },
   "results": {
